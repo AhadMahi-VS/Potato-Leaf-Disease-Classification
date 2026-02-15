@@ -1,0 +1,58 @@
+# ═══════════════════════════════════════
+# .gitignore — Potato Leaf Disease Project
+# ═══════════════════════════════════════
+
+# ── Dataset (too large for GitHub) ──
+Potato Leaf Disease Dataset*/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+!images/*.png
+!images/*.jpg
+
+# ── Model files (too large) ──
+saved_models/
+*.h5
+*.keras
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Virtual Environment ──
+venv/
+env/
+.venv/
+ENV/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ── VS Code ──
+.vscode/
+
+# ── OS Files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Large/Temp Files ──
+*.zip
+*.tar.gz
+*.rar
+*.log
+*.tmp
